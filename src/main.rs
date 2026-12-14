@@ -1,0 +1,25 @@
+mod lesson2;
+mod lesson3;
+
+// larn
+fn main() {
+    let name = "Sabbir Hossen";
+    let age = 25;
+    let mut balance = 1000.00;
+
+    println!("name: {}", name);
+    println!("age: {}", age);
+    println!("balance: {} taka", balance);
+
+    balance = balance + 500.00;
+    println!("Top-up er por balance: {} taka", balance);
+
+    balance = balance - 200.00; 
+    println!("Diposit er por balance: {} taka", balance);
+
+    println!("lesson2 item print");
+    lesson2::main();
+
+    println!("lesson3 item print");
+    lesson3::lesson3();
+}
