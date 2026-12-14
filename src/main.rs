@@ -1,5 +1,7 @@
 mod lesson2;
 mod lesson3;
+mod lesson4;
+mod lesson5;
 
 // learn rust programming 
 fn main() {
@@ -22,4 +24,10 @@ fn main() {
 
     println!("lesson3 item print");
     lesson3::lesson3();
+
+    println!("lesson4 item print");
+    lesson4::lesson4();
+
+    println!("lesson5 item print");
+    lesson5::lesson5();
 }
