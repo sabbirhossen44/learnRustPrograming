@@ -1,7 +1,7 @@
 mod lesson2;
 mod lesson3;
 
-// larn
+// learn rust programming 
 fn main() {
     let name = "Sabbir Hossen";
     let age = 25;
